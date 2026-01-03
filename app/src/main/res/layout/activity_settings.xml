@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/edtStaSsid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="STA SSID" />
+
+        <EditText
+            android:id="@+id/edtStaPass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="STA Password"
+            android:inputType="textPassword"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/edtApSsid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="AP SSID"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/edtApPass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="AP Password"
+            android:inputType="textPassword"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/edtPanelPass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Panel Password"
+            android:inputType="textPassword"
+            android:layout_marginTop="8dp" />
+
+        <CheckBox
+            android:id="@+id/chkHide"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hide AP"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnScanWifi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scan Wifi"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnConnectSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Connect &amp; Save"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnSaveSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnBackSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+</ScrollView>
+

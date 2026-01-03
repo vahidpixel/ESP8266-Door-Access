@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Simple vacation/sun icon -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,5a5,5 0 1 1 0,10 5,5 0 0 1 0,-10zm0,-3h0a1,1 0 0 1 1,1v2a1,1 0 0 1 -2,0V3a1,1 0 0 1 1,-1zm0,18h0a1,1 0 0 1 1,1v2a1,1 0 0 1 -2,0v-2a1,1 0 0 1 1,-1zm10,-8a1,1 0 0 1 -1,1h-2a1,1 0 0 1 0,-2h2a1,1 0 0 1 1,1zm-16,0a1,1 0 0 1 -1,1H3a1,1 0 0 1 0,-2h2a1,1 0 0 1 1,1zm12.95,6.536a1,1 0 0 1 0,1.414l-1.414,1.414a1,1 0 0 1 -1.414,-1.414l1.414,-1.414a1,1 0 0 1 1.414,0zM7.879,4.05a1,1 0 0 1 0,1.414L6.464,6.879A1,1 0 1 1 5.05,5.464L6.464,4.05A1,1 0 0 1 7.879,4.05zm8.486,1.414a1,1 0 0 1 0,-1.414l1.414,-1.414a1,1 0 1 1 1.414,1.414L17.779,5.464a1,1 0 0 1 -1.414,0zM5.05,18.536a1,1 0 0 1 1.414,0l1.414,1.414a1,1 0 1 1 -1.414,1.414L5.05,19.95a1,1 0 0 1 0,-1.414z" />
+</vector>
+

@@ -1,0 +1,11 @@
+<resources>
+    <style name="ShapeAppearanceOverlay.MaterialComponents.Corner.Full" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.App.CornerFull" parent="ShapeAppearanceOverlay.MaterialComponents.Corner.Full">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
